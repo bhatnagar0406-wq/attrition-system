@@ -1,6 +1,6 @@
 # Multi-Agent Employee Attrition Risk Prediction & Retention ROI System
 ![Employee view](Doc/docs/employee.png)
-![Team dashboard](Doc/docs/team.png)SS
+![Team dashboard](Doc/docs/team.png)
 
 Predicts which employees are likely to leave, explains why, recommends retention actions,
 and estimates the ROI of each action under explicit, editable assumptions.
