@@ -1,0 +1,51 @@
+# All business assumptions live here. Change them, don't hardcode them.
+# These are ILLUSTRATIVE assumptions; cite sources in the README before quoting results.
+
+data:
+  path: data/raw/ibm_hr_attrition.csv
+  target: Attrition
+  drop_columns: [EmployeeCount, EmployeeNumber, Over18, StandardHours]
+
+model:
+  test_size: 0.2
+  random_state: 42
+  cv_folds: 5
+
+business:
+  # Cost of replacing an employee as a fraction of annual salary
+  # (commonly cited range is roughly 0.5x-2x; pick and justify one)
+  replacement_cost_multiplier: 1.0
+  months_per_year: 12
+
+interventions:
+  # cost = fraction of annual salary (one-off, year 1); success_rate = assumed reduction
+  # in probability of leaving. These are assumptions, not measured effects.
+  salary_adjustment:   {cost_pct_salary: 0.08, success_rate: 0.30}
+  training_program:    {cost_pct_salary: 0.03, success_rate: 0.15}
+  role_change:         {cost_pct_salary: 0.02, success_rate: 0.20}
+  flexible_work:       {cost_pct_salary: 0.01, success_rate: 0.15}
+  reduce_overtime:     {cost_pct_salary: 0.02, success_rate: 0.25}
+
+risk_bands:            # calibrated probability cut-offs
+  medium: 0.15
+  high: 0.35
+
+# Which interventions address which risk drivers (used by the Intervention Agent)
+driver_to_interventions:
+  OverTime: [reduce_overtime]
+  WorkLifeBalance: [flexible_work, reduce_overtime]
+  DistanceFromHome: [flexible_work]
+  BusinessTravel: [flexible_work]
+  MonthlyIncome: [salary_adjustment]
+  PercentSalaryHike: [salary_adjustment]
+  StockOptionLevel: [salary_adjustment]
+  YearsSinceLastPromotion: [role_change, salary_adjustment]
+  YearsInCurrentRole: [role_change]
+  JobLevel: [role_change]
+  JobRole: [role_change]
+  JobInvolvement: [role_change, training_program]
+  JobSatisfaction: [role_change, training_program]
+  EnvironmentSatisfaction: [flexible_work, role_change]
+  RelationshipSatisfaction: [role_change]
+  TrainingTimesLastYear: [training_program]
+  YearsWithCurrManager: [role_change]

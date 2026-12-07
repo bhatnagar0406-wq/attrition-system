@@ -1,0 +1,122 @@
+[
+  {
+    "employee_index": 0,
+    "actual_left": 1,
+    "top_drivers": [
+      {
+        "feature": "OverTime",
+        "value": "Yes",
+        "impact": 1.2077,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "NumCompaniesWorked",
+        "value": 8,
+        "impact": 1.0099,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "WorkLifeBalance",
+        "value": 1,
+        "impact": 0.5638,
+        "direction": "increases_risk"
+      }
+    ]
+  },
+  {
+    "employee_index": 1,
+    "actual_left": 0,
+    "top_drivers": [
+      {
+        "feature": "BusinessTravel",
+        "value": "Travel_Frequently",
+        "impact": 0.652,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "PercentSalaryHike",
+        "value": 23,
+        "impact": -0.4743,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "OverTime",
+        "value": "No",
+        "impact": -0.4467,
+        "direction": "decreases_risk"
+      }
+    ]
+  },
+  {
+    "employee_index": 2,
+    "actual_left": 1,
+    "top_drivers": [
+      {
+        "feature": "OverTime",
+        "value": "Yes",
+        "impact": 1.2077,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "JobRole",
+        "value": "Laboratory Technician",
+        "impact": 1.198,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "EducationField",
+        "value": "Other",
+        "impact": -0.6683,
+        "direction": "decreases_risk"
+      }
+    ]
+  },
+  {
+    "employee_index": 3,
+    "actual_left": 0,
+    "top_drivers": [
+      {
+        "feature": "OverTime",
+        "value": "Yes",
+        "impact": 1.2077,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "BusinessTravel",
+        "value": "Travel_Frequently",
+        "impact": 0.652,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "EnvironmentSatisfaction",
+        "value": 4,
+        "impact": -0.607,
+        "direction": "decreases_risk"
+      }
+    ]
+  },
+  {
+    "employee_index": 4,
+    "actual_left": 0,
+    "top_drivers": [
+      {
+        "feature": "JobRole",
+        "value": "Laboratory Technician",
+        "impact": 1.198,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "NumCompaniesWorked",
+        "value": 9,
+        "impact": 1.1952,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "EnvironmentSatisfaction",
+        "value": 1,
+        "impact": 0.5679,
+        "direction": "increases_risk"
+      }
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "groups": {
+    "Gender": [
+      {
+        "group": "Female",
+        "n": 116,
+        "actual_leavers": 16,
+        "flagged_rate": 0.129,
+        "recall_TPR": 0.5,
+        "false_pos_rate": 0.07
+      },
+      {
+        "group": "Male",
+        "n": 178,
+        "actual_leavers": 31,
+        "flagged_rate": 0.14,
+        "recall_TPR": 0.419,
+        "false_pos_rate": 0.082
+      }
+    ],
+    "AgeGroup": [
+      {
+        "group": "30-39",
+        "n": 125,
+        "actual_leavers": 14,
+        "flagged_rate": 0.128,
+        "recall_TPR": 0.571,
+        "false_pos_rate": 0.072
+      },
+      {
+        "group": "40-49",
+        "n": 67,
+        "actual_leavers": 8,
+        "flagged_rate": 0.09,
+        "recall_TPR": 0.25,
+        "false_pos_rate": 0.068
+      },
+      {
+        "group": "50+",
+        "n": 34,
+        "actual_leavers": 8,
+        "flagged_rate": 0.029,
+        "recall_TPR": 0.125,
+        "false_pos_rate": 0.0
+      },
+      {
+        "group": "<30",
+        "n": 68,
+        "actual_leavers": 17,
+        "flagged_rate": 0.25,
+        "recall_TPR": 0.588,
+        "false_pos_rate": 0.137
+      }
+    ],
+    "MaritalStatus": [
+      {
+        "group": "Divorced",
+        "n": 64,
+        "actual_leavers": 4,
+        "flagged_rate": 0.047,
+        "recall_TPR": 0.5,
+        "false_pos_rate": 0.017
+      },
+      {
+        "group": "Married",
+        "n": 133,
+        "actual_leavers": 18,
+        "flagged_rate": 0.06,
+        "recall_TPR": 0.222,
+        "false_pos_rate": 0.035
+      },
+      {
+        "group": "Single",
+        "n": 97,
+        "actual_leavers": 25,
+        "flagged_rate": 0.299,
+        "recall_TPR": 0.6,
+        "false_pos_rate": 0.194
+      }
+    ]
+  },
+  "summary": [
+    {
+      "attribute": "Gender",
+      "flag_rate_ratio_min/max": 0.92,
+      "recall_gap": 0.081,
+      "fpr_gap": 0.012
+    },
+    {
+      "attribute": "AgeGroup",
+      "flag_rate_ratio_min/max": 0.12,
+      "recall_gap": 0.463,
+      "fpr_gap": 0.137
+    },
+    {
+      "attribute": "MaritalStatus",
+      "flag_rate_ratio_min/max": 0.16,
+      "recall_gap": 0.378,
+      "fpr_gap": 0.177
+    }
+  ]
+}

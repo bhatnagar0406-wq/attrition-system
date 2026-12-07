@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+imbalanced-learn
+pyyaml
+joblib
+matplotlib
+pytest
+# later phases
+langgraph
+streamlit>=1.50
